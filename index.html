@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ruslan Kassanov">
 <title>Decommission Equipment Form</title>
 <meta name="claude:search" content="A phone-friendly decommission form for cell site technicians that also works on a computer. Enter site details, add each antenna, radio, TMA or diplexer with its type, a note and label photos, and scan label text from a photo on the phone to copy it. Before export it asks for the total count of antennas, RRH, TMA and diplexers and a photo of all the equipment together. Exports one ZIP with a site info text file and every photo at original size, named by site and unit. Also called a decom photo log or closeout photo sheet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,6 +98,7 @@ input.bad{border-color:var(--bad);box-shadow:0 0 0 2px var(--bad)}
   </div>
   <p class="sub" id="saved" aria-live="polite"></p>
   <p class="sub" style="display:flex;justify-content:flex-end"><button class="chip" id="clear" type="button">Start a new site</button></p>
+  <p class="sub" id="copyr" style="text-align:center;font-size:12px;margin:22px 0 16px">© 2026 Ruslan Kassanov. All rights reserved.</p>
 </div>
 
 <style>
